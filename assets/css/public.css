@@ -1,0 +1,386 @@
+/* Tailmed Public Booking Form Styles */
+
+.tailmed-booking-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.tailmed-booking-container {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  position: relative;
+}
+
+/* Steps */
+.tailmed-step {
+  display: none;
+}
+
+.tailmed-step-active {
+  display: block;
+}
+
+.tailmed-step-title {
+  margin: 0 0 30px 0;
+  font-size: 28px;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* Fee Plans */
+.tailmed-fee-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.tailmed-fee-plan {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tailmed-fee-plan:hover {
+  border-color: #2271b1;
+  box-shadow: 0 4px 12px rgba(34, 113, 177, 0.1);
+}
+
+.tailmed-fee-plan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.tailmed-fee-plan h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.tailmed-fee-plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  font-weight: 600;
+  color: #2271b1;
+}
+
+.tailmed-currency {
+  font-size: 16px;
+}
+
+.tailmed-amount {
+  font-size: 24px;
+}
+
+.tailmed-fee-plan-description {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+}
+
+.tailmed-fee-plan-meta {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+/* Forms */
+.tailmed-form {
+  max-width: 100%;
+}
+
+.tailmed-form-section {
+  margin-bottom: 32px;
+}
+
+.tailmed-form-section h3 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  color: #1a1a1a;
+  font-weight: 600;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 8px;
+}
+
+.tailmed-form-group {
+  margin-bottom: 20px;
+}
+
+.tailmed-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+.tailmed-form-group input[type="text"],
+.tailmed-form-group input[type="email"],
+.tailmed-form-group input[type="tel"],
+.tailmed-form-group input[type="date"],
+.tailmed-form-group input[type="time"],
+.tailmed-form-group select,
+.tailmed-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 15px;
+  transition: border-color 0.3s ease;
+}
+
+.tailmed-form-group input:focus,
+.tailmed-form-group select:focus,
+.tailmed-form-group textarea:focus {
+  outline: none;
+  border-color: #2271b1;
+  box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.1);
+}
+
+.tailmed-form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+/* Discount Input */
+.tailmed-discount-input {
+  display: flex;
+  gap: 8px;
+}
+
+.tailmed-discount-input input {
+  flex: 1;
+}
+
+#tailmed-discount-message {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+#tailmed-discount-message.success {
+  color: #00a32a;
+}
+
+#tailmed-discount-message.error {
+  color: #d63638;
+}
+
+/* Price Summary */
+.tailmed-price-summary {
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.tailmed-price-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 15px;
+}
+
+.tailmed-discount-row {
+  color: #00a32a;
+}
+
+.tailmed-total-row {
+  border-top: 2px solid #ddd;
+  margin-top: 8px;
+  padding-top: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+/* Payment Methods */
+.tailmed-payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tailmed-payment-method {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tailmed-payment-method:hover {
+  border-color: #2271b1;
+}
+
+.tailmed-payment-method input[type="radio"] {
+  margin-right: 12px;
+}
+
+/* Buttons */
+.tailmed-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tailmed-btn-primary {
+  background: #2271b1;
+  color: #fff;
+}
+
+.tailmed-btn-primary:hover {
+  background: #135e96;
+}
+
+.tailmed-btn-secondary {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.tailmed-btn-secondary:hover {
+  background: #e0e0e0;
+}
+
+.tailmed-form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+/* Confirmation */
+.tailmed-confirmation {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.tailmed-confirmation-icon {
+  width: 80px;
+  height: 80px;
+  background: #00a32a;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  margin: 0 auto 24px;
+}
+
+.tailmed-confirmation h2 {
+  color: #00a32a;
+  margin-bottom: 16px;
+}
+
+#tailmed-booking-details {
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 24px 0;
+  text-align: left;
+}
+
+/* Progress Indicator */
+.tailmed-progress {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.tailmed-progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  position: relative;
+  opacity: 0.4;
+}
+
+.tailmed-progress-step::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background: #e0e0e0;
+  z-index: -1;
+}
+
+.tailmed-progress-step:last-child::after {
+  display: none;
+}
+
+.tailmed-progress-active {
+  opacity: 1;
+}
+
+.tailmed-progress-number {
+  width: 32px;
+  height: 32px;
+  background: #e0e0e0;
+  color: #666;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.tailmed-progress-active .tailmed-progress-number {
+  background: #2271b1;
+  color: #fff;
+}
+
+.tailmed-progress-label {
+  font-size: 12px;
+  color: #666;
+}
+
+.tailmed-error {
+  color: #d63638;
+  padding: 16px;
+  background: #fef7f7;
+  border-left: 4px solid #d63638;
+  border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tailmed-booking-container {
+    padding: 24px;
+  }
+
+  .tailmed-fee-plans {
+    grid-template-columns: 1fr;
+  }
+
+  .tailmed-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .tailmed-progress-label {
+    display: none;
+  }
+}

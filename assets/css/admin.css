@@ -1,0 +1,125 @@
+/* Tailmed Admin Styles */
+
+.tailmed-dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.tailmed-stat-box {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 4px;
+  padding: 20px;
+  text-align: center;
+}
+
+.tailmed-stat-box h3 {
+  margin: 0 0 10px 0;
+  font-size: 32px;
+  color: #2271b1;
+}
+
+.tailmed-stat-box p {
+  margin: 0;
+  color: #646970;
+}
+
+.tailmed-dashboard-quick-links {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 4px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.tailmed-dashboard-quick-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tailmed-dashboard-quick-links li {
+  margin: 10px 0;
+}
+
+.tailmed-admin-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.tailmed-admin-form,
+.tailmed-admin-list {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 4px;
+  padding: 20px;
+}
+
+.tailmed-admin-form h2,
+.tailmed-admin-list h2 {
+  margin-top: 0;
+}
+
+.tailmed-status-active {
+  display: inline-block;
+  padding: 3px 8px;
+  background: #00a32a;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.tailmed-status-inactive {
+  display: inline-block;
+  padding: 3px 8px;
+  background: #dba617;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.tailmed-status-pending {
+  display: inline-block;
+  padding: 3px 8px;
+  background: #72aee6;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.tailmed-payment-completed {
+  display: inline-block;
+  padding: 3px 8px;
+  background: #00a32a;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.tailmed-payment-pending {
+  display: inline-block;
+  padding: 3px 8px;
+  background: #dba617;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.tailmed-payment-failed {
+  display: inline-block;
+  padding: 3px 8px;
+  background: #d63638;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+@media (max-width: 1200px) {
+  .tailmed-admin-layout {
+    grid-template-columns: 1fr;
+  }
+}
