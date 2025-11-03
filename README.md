@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tailmed - Veterinary Telemedicine Plugin
 
 A comprehensive WordPress plugin for UK/EU veterinary telemedicine consultations with booking, payments, and compliance features.
@@ -132,3 +133,7 @@ GPL v2 or later
 - Admin reports and settings
 - REST API endpoints
 - RCVS compliance features
+=======
+# TailMedPlugin
+telemedicine pluging for wordpress websites
+>>>>>>> a0036f190333f033e0ba19967a04db2886df92d6
